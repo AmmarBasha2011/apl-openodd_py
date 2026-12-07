@@ -1,0 +1,20 @@
+{
+  "name": "openodd_py",
+  "package": "openodd-py",
+  "version": "1.0.0",
+  "title": "مكتبة openodd_py — مكتبة openodd للغة APL للغة APL",
+  "description": "مكتبة openodd للغة APL. كلمات عربية للغة APL تلف حزمة openodd.",
+  "entry": "openodd_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openodd-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openodd_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openodd_py"
+}
